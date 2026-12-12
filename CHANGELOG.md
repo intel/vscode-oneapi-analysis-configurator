@@ -1,5 +1,9 @@
 # Change Log
 
+## 0.1.35
+
+- Security: Updated dependencies to address reported vulnerabilities.
+
 ## 0.1.34
 
 - Security: Addressed multiple reported CVE vulnerabilities.
